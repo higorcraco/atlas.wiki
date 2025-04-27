@@ -21,7 +21,7 @@
 
    * Baixe a chave PEM (ela será usada para SSH).
 
-## 1 - Instalar Docker na EC2
+## 2 - Instalar Docker na EC2
 
 
 Conecte via SSH

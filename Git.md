@@ -1,4 +1,3 @@
-### Git
   - Windows: [Baixe](https://git-scm.com/downloads) e instale o git com as opções padrão. (Windows)
   - Ubuntu/Mint: Execute o comando`sudo apt-get install git`
   - Com o `Git Bash` ou `Terminal` aberto, configure o Usuário e Senha:

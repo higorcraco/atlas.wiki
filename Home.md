@@ -1,3 +1,3 @@
 Welcome to the Atlas wiki!
 
-* GIT
+* [GIT](https://github.com/higorcraco/atlas/wiki/GIT)
